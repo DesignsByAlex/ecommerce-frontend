@@ -1,0 +1,50 @@
+/* Fondo general y tipografía */
+body {
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Espacio para el navbar fijo */
+main {
+  padding-top: 90px;
+}
+
+/* Botones */
+button {
+  transition: all 0.2s ease-in-out;
+  font-weight: 500;
+}
+
+/* Enlaces */
+a {
+  color: #2563eb;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+/* Navbar fijo */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 50;
+}
+
+/* Mejor separación entre secciones */
+section {
+  margin-bottom: 3rem;
+}
+
+/* Mejor apariencia de texto */
+h1, h2 {
+  letter-spacing: -0.02em;
+}
